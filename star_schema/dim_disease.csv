@@ -1,0 +1,16 @@
+Disease_ID,Disease,Disease_Detected
+1,Unknown,No
+2,Healthy,No
+3,Rust,Yes
+4,Leaf Blight,Yes
+5,Wilt,Yes
+6,Leaf Blight,Unknown
+7,Wilt,Unknown
+8,Healthy,Unknown
+9,Blast,Yes
+10,Unknown,Yes
+11,Early Blight,Yes
+12,Unknown,Unknown
+13,Rust,Unknown
+14,Blast,Unknown
+15,Early Blight,Unknown
